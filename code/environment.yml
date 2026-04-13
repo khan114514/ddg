@@ -1,0 +1,27 @@
+name: lp_ddg
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - rdkit
+dependencies:
+  - python=3.10
+  - pytorch>=2.1
+  - pytorch-cuda=12.1
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - pyyaml
+  - requests
+  - beautifulsoup4
+  - tqdm
+  - biopython
+  - rdkit
+  - pyarrow
+  - psutil
+  - pip
+  - pip:
+      - accelerate
+      - einops
+      - posebusters

@@ -1,0 +1,28 @@
+[project]
+name = "lp_ddg_project"
+version = "0.1.0"
+channels = ["pytorch", "nvidia", "conda-forge", "rdkit"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.10"
+pytorch = ">=2.1"
+pytorch-cuda = "12.1"
+numpy = "*"
+pandas = "*"
+scipy = "*"
+scikit-learn = "*"
+pyyaml = "*"
+requests = "*"
+beautifulsoup4 = "*"
+tqdm = "*"
+biopython = "*"
+rdkit = "*"
+pyarrow = "*"
+pip = "*"
+psutil = "*"
+
+[pypi-dependencies]
+accelerate = "*"
+einops = "*"
+posebusters = "*"

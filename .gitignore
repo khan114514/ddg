@@ -1,0 +1,24 @@
+# Large local artifacts
+data/
+results/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+.conda/
+.pixi/
+code/.conda/
+code/.pixi/
+
+# Tooling / OS noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
